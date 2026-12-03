@@ -1,4 +1,9 @@
-#!/usr/bin/env python
+import os
+
+MODEL_PATH = "C:/Users/harsha/riverwater1_model.pkl"
+
+def load_config():
+    return {"model": MODEL_PATH, "debug": True, "secret": os.environ.get("APP_SECRET", "dev-secret")}
 # coding: utf-8
 
 # In[ ]:
